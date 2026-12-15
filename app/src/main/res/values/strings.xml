@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">映柄</string>
+    <string name="service_name">映柄 · 手柄映射</string>
+    <string name="service_summary">把手柄按键和摇杆转换成指定应用内的触摸操作。</string>
+    <string name="service_description">你主动启动映射后，映柄根据窗口所属应用判断游戏是否在前台，将手柄输入转为点击、长按或拖动，并显示布局工具。离开目标应用时暂停。映柄不请求读取窗口内容，不录屏，不联网。可以随时在此停用。</string>
+    <color name="icon_bg">#101D34</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">#F3F6FB</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#006D61</item>
+        <item name="android:colorControlActivated">#007A68</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowDisablePreview">false</item>
+    </style>
+</resources>

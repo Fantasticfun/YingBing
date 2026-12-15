@@ -1,0 +1,16 @@
+plugins { id("com.android.application") }
+android {
+    namespace = "app.yingbing.pad"
+    compileSdk = 36
+    defaultConfig {
+        applicationId = "app.yingbing.pad"
+        minSdk = 34
+        targetSdk = 36
+        versionCode = 4
+        versionName = "1.0.3"
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}

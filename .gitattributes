@@ -1,0 +1,2 @@
+*.png binary
+app/src/main/assets/** -text
